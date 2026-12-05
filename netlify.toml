@@ -1,0 +1,6 @@
+[build]
+  publish = "Main"
+  functions = "netlify/functions"
+
+[dev]
+  publish = "Main"
