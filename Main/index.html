@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروعي قانونياً</title>
+    <link rel="stylesheet" href="design.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="#home">
+            <span class="logo">⚖</span>
+            <span>
+                مشروعي قانونياً
+                <small>دليل ومساعد قانوني لأصحاب المشاريع الصغيرة</small>
+            </span>
+        </a>
+
+        <nav id="nav"></nav>
+
+        <button id="theme" aria-label="تغيير المظهر">◐</button>
+    </header>
+
+    <main>
+
+        <!-- Homepage -->
+
+        <section id="home" class="page">
+            <div class="hero">
+                <div>
+                    <span class="eyebrow">
+                        منصة التمكين القانوني • المملكة العربية السعودية
+                    </span>
+
+                    <h1>
+                        ابدأ مشروعك.<br>
+                        <em>بثقة قانونية.</em>
+                    </h1>
+
+                    <p>
+                        دليلك لفهم الأنظمة السعودية، ومعرفة حقوقك وواجباتك،
+                        واتخاذ خطوات تأسيس مشروعك بوضوح.
+                    </p>
+
+                    <a class="primary" href="#guide">
+                        ابدأ دليل التأسيس ←
+                    </a>
+
+                    <a class="outline" href="#assistant">
+                        اسأل المساعد
+                    </a>
+                </div>
+
+                <div class="seal" aria-hidden="true">
+                    ⚖
+                    <small>وعي • حماية • تمكين</small>
+                </div>
+            </div>
+
+            <div class="section-title">
+                <span>01 / خدمات المنصة</span>
+                <h2>كل ما تحتاجه في مكان واحد</h2>
+            </div>
+
+            <div class="grid" id="services"></div>
+
+            <div class="banner">
+                <h2>خطوة واعية، لمستقبل أعمال أكثر أماناً</h2>
+                <a class="primary" href="#guide">ابدأ رحلتك</a>
+            </div>
+        </section>
+
+        <!-- Legal Establishment Guide -->
+
+        <section id="guide" class="page" hidden>
+            <div class="section-title">
+                <span>02 / التأسيس</span>
+                <h1>دليل التأسيس القانوني</h1>
+                <p>
+                    اختر نوع مشروعك لتظهر لك الخطوات المناسبة له.
+                    علّم ما أنجزته ويحفظ المتصفح تقدمك لكل نوع.
+                </p>
+            </div>
+
+            <div class="panel">
+                <h2>ما نوع مشروعك؟</h2>
+                <div id="types"></div>
+            </div>
+
+            <div id="steps"></div>
+        </section>
+
+        <!-- Rights and Duties -->
+
+        <section id="rights" class="page" hidden>
+            <div class="section-title">
+                <span>03 / المعرفة القانونية</span>
+                <h1>الحقوق والواجبات</h1>
+                <p>
+                    تعرف على أهم حقوقك وواجباتك كصاحب مشروع
+                    وفق الأنظمة السعودية.
+                </p>
+            </div>
+
+            <div class="tabs">
+                <button data-tab="rights" class="active">الحقوق</button>
+                <button data-tab="duties">الواجبات</button>
+            </div>
+
+            <div id="rightsList"></div>
+        </section>
+
+        <!-- Common Legal Problems -->
+
+        <section id="problems" class="page" hidden>
+            <div class="section-title">
+                <span>04 / إدارة المخاطر</span>
+                <h1>حل المشكلات الشائعة</h1>
+                <p>
+                    أبرز الحالات الشائعة التي قد تواجه أصحاب المشاريع،
+                    مع توضيح كيفية التصرف.
+                </p>
+            </div>
+
+            <div id="issues"></div>
+
+            <div class="banner">
+                <h2>لحالتك الخاصة، اسأل المساعد القانوني</h2>
+                <a class="primary" href="#assistant">اسأل الآن</a>
+            </div>
+        </section>
+
+        <!-- Legal Assistant -->
+
+        <section id="assistant" class="page" hidden>
+            <div class="section-title">
+                <span>05 / المساعدة</span>
+                <h1>المساعد القانوني الذكي</h1>
+                <p>استكشف المعلومات القانونية المتاحة في المنصة.</p>
+            </div>
+
+            <div class="chat" id="chat">
+                <div class="chat-head">
+                    <strong>⚖ المساعد القانوني</strong>
+                    <button id="reset">محادثة جديدة</button>
+                </div>
+
+                <div class="messages" id="messages" aria-live="polite"></div>
+
+                <div class="suggestions" id="suggestions"></div>
+
+                <form id="chatForm">
+                    <input
+                        id="question"
+                        placeholder="اكتب سؤالك هنا..."
+                        required
+                        autocomplete="off"
+                    >
+
+                    <button class="primary" type="submit">
+                        إرسال
+                    </button>
+                </form>
+
+                <small class="notice">
+    مساعد مدعوم بالذكاء الاصطناعي لتقديم المعلومات
+    القانونية العامة. لا يغني عن استشارة محامٍ مختص.
+    يرجى عدم مشاركة البيانات الشخصية أو السرية.
+</small>
+            </div>
+        </section>
+
+        <!-- About -->
+
+        <section id="about" class="page" hidden>
+            <div class="section-title">
+                <span>06 / رسالتنا</span>
+                <h1>عن المنصة</h1>
+                <p>
+                    مشروعي قانونياً منصة توعوية تساعد أصحاب المشاريع
+                    الصغيرة على فهم المتطلبات القانونية في المملكة.
+                </p>
+            </div>
+
+            <div class="grid">
+                <article class="panel">
+                    <h2>خطوات واضحة</h2>
+                    <p>دليل يساعدك على تنظيم مراحل التأسيس.</p>
+                </article>
+
+                <article class="panel">
+                    <h2>لغة مبسطة</h2>
+                    <p>معلومات قانونية يسهل الوصول إليها.</p>
+                </article>
+
+                <article class="panel">
+                    <h2>مساعد قانوني</h2>
+                    <p>استكشاف الأسئلة والمشكلات الشائعة.</p>
+                </article>
+            </div>
+
+            <div class="panel">
+                <h2>المراجع الرسمية</h2>
+
+                <div class="links">
+                    <a href="https://laws.boe.gov.sa/"
+                       target="_blank" rel="noopener">
+                        هيئة الخبراء بمجلس الوزراء
+                    </a>
+
+                    <a href="https://mc.gov.sa/"
+                       target="_blank" rel="noopener">
+                        وزارة التجارة
+                    </a>
+
+                    <a href="https://business.sa/"
+                       target="_blank" rel="noopener">
+                        المركز السعودي للأعمال
+                    </a>
+
+                    <a href="https://zatca.gov.sa/"
+                       target="_blank" rel="noopener">
+                        هيئة الزكاة والضريبة والجمارك
+                    </a>
+
+                    <a href="https://saip.gov.sa/"
+                       target="_blank" rel="noopener">
+                        الهيئة السعودية للملكية الفكرية
+                    </a>
+
+                    <a href="https://hrsd.gov.sa/"
+                       target="_blank" rel="noopener">
+                        وزارة الموارد البشرية
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        مشروعي قانونياً ©
+        <span>معلومات عامة وليست استشارة قانونية</span>
+        <a href="#about">عن المنصة</a>
+    </footer>
+
+    <a class="floating" href="#assistant" aria-label="المساعد القانوني">
+        ⚖ <span>اسأل المساعد</span>
+    </a>
+</body>
+</html>
