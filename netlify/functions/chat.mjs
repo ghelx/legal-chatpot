@@ -143,7 +143,7 @@ https://saip.gov.sa/
             );
 
             return Response.json(
-                { error: 'AI service unavailable' },
+                { error: 'AI service unavailable', geminiStatus: response.status },
                 { status: 502 }
             );
         }
